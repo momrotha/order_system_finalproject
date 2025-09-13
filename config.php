@@ -3,7 +3,7 @@
 // config.php - Database configuration
 $host = 'localhost';
 $username = 'root';
-$password = '12345678'; // Default XAMPP password is empty
+$password = ''; // Default XAMPP password is empty
 $database = 'order_management_system';
 
 try {
